@@ -1,18 +1,18 @@
 # Comprendre et Parler
 
-Application web développée dans le cadre d'un projet intégré à la Haute École Robert Schuman (HERS).
+Application web développée dans le cadre d'un projet intégré à la **Haute École Robert Schuman (HERS)**.
 
-L'application permet notamment de gérer des **interprètes**, des **bénéficiaires**, des **missions** et des **créneaux horaires**, avec une interface web permettant de consulter et gérer les différentes informations.
+L'application permet notamment de gérer des interprètes, des bénéficiaires, des missions et des créneaux horaires, avec une interface web permettant de consulter et de gérer les différentes informations.
 
 ## Technologies utilisées
 
-* Java
-* Spring Boot
-* Maven
-* Base de données SQL
-* HTML / CSS / JavaScript
-* Thymeleaf
-* Bootstrap
+- Java
+- Spring Boot
+- Maven
+- Base de données SQL
+- HTML / CSS / JavaScript
+- Thymeleaf
+- Bootstrap
 
 ## Structure du projet
 
@@ -42,10 +42,10 @@ L'application permet notamment de gérer des **interprètes**, des **bénéficia
 
 Avant de lancer l'application, il faut disposer de :
 
-* un JDK compatible avec le projet ;
-* une base de données compatible avec les scripts SQL ;
-* IntelliJ IDEA ou un autre IDE Java ;
-* Maven (facultatif si le Maven Wrapper est utilisé).
+- Un JDK compatible avec le projet ;
+- Une base de données compatible avec les scripts SQL ;
+- IntelliJ IDEA ou un autre IDE Java ;
+- Maven (facultatif si le Maven Wrapper est utilisé).
 
 ### 1. Télécharger le projet
 
@@ -82,7 +82,7 @@ Les identifiants présents dans la version publique du projet sont volontairemen
 
 Il faut remplacer ces valeurs par les paramètres correspondant à votre propre environnement local.
 
-Exemple :
+**Exemple :**
 
 ```properties
 spring.application.name=Comprendre_et_Parler
@@ -99,11 +99,11 @@ mail.password=XXXX
 mail.from=XXXX
 ```
 
-**Aucun compte ou mot de passe personnel n'est fourni avec ce dépôt.**
+Aucun compte ou mot de passe personnel n'est fourni avec ce dépôt.
 
 ### 4. Lancer l'application
 
-Avec IntelliJ IDEA, ouvrir le projet en tant que projet Maven puis lancer :
+Avec IntelliJ IDEA, ouvrir le projet en tant que projet Maven puis lancer la classe :
 
 ```text
 ComprendreEtParlerApplication.java
@@ -113,31 +113,31 @@ ComprendreEtParlerApplication.java
 
 La base de données contient des comptes fictifs permettant de tester les différentes fonctionnalités de l'application.
 
-| Rôle         | Identifiant | Mot de passe |
-| ------------ | ----------- | ------------ |
-| Responsable  | `LM2601`    | `DemoUserPI` |
-| Responsable  | `TD2601`    | `DemoUserPI` |
-| Interprète   | `ML2601`    | `DemoUserPI` |
-| Interprète   | `CB2601`    | `DemoUserPI` |
-| Bénéficiaire | `EP2601`    | `DemoUserPI` |
-| Bénéficiaire | `HM2601`    | `DemoUserPI` |
+| Rôle | Identifiant | Mot de passe |
+|---|---|---|
+| Responsable | `LM2601` | `DemoUserPI` |
+| Responsable | `TD2601` | `DemoUserPI` |
+| Interprète | `ML2601` | `DemoUserPI` |
+| Interprète | `CB2601` | `DemoUserPI` |
+| Bénéficiaire | `EP2601` | `DemoUserPI` |
+| Bénéficiaire | `HM2601` | `DemoUserPI` |
 
-Les données présentes dans la base sont des **données de démonstration fictives**.
+Les données présentes dans la base sont des données de démonstration fictives.
 
 ## Fonctionnalités principales
 
 L'application permet notamment de :
 
-* gérer les utilisateurs ;
-* gérer les interprètes ;
-* gérer les bénéficiaires ;
-* consulter et gérer les missions ;
-* gérer les disponibilités et créneaux horaires ;
-* gérer différentes compétences ;
-* consulter les informations liées aux utilisateurs ;
-* gérer l'authentification ;
-* gérer les mots de passe ;
-* consulter un calendrier des horaires.
+- Gérer les utilisateurs ;
+- Gérer les interprètes ;
+- Gérer les bénéficiaires ;
+- Consulter et gérer les missions ;
+- Gérer les disponibilités et les créneaux horaires ;
+- Gérer différentes compétences ;
+- Consulter les informations liées aux utilisateurs ;
+- Gérer l'authentification ;
+- Gérer les mots de passe ;
+- Consulter un calendrier des horaires.
 
 ## Tests
 
@@ -157,10 +157,14 @@ Les informations sensibles du projet original ont été retirées ou remplacées
 
 Les données personnelles présentes dans les scripts SQL ont également été remplacées par des données de démonstration.
 
-Pour une utilisation réelle, les identifiants de base de données et les paramètres de messagerie doivent être configurés localement et ne doivent pas être publiés dans le dépôt.
+Pour une utilisation réelle :
+
+- Les identifiants de base de données doivent être configurés localement ;
+- Les paramètres de messagerie doivent être configurés localement ;
+- Les informations sensibles ne doivent jamais être publiées dans le dépôt.
 
 ## Projet
 
 Projet réalisé dans le cadre du cursus informatique à la **Haute École Robert Schuman (HERS)**.
 
-Version publiée à des fins de portfolio et de démonstration.
+*Version publiée à des fins de portfolio et de démonstration.*
